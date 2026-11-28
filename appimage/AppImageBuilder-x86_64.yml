@@ -16,7 +16,7 @@ AppDir:
   path: ./AppDir
   app_info:
     id: findesk
-    name: FinDesk
+    name: findesk
     icon: findesk
     version: 1.5.3
     exec: usr/share/rustdesk/rustdesk

@@ -2903,15 +2903,6 @@ jobs:
           sudo appimage-builder --skip-tests --recipe ./AppImageBuilder-${{ matrix.job.arch }}.yml
           cmp AppDir/AppRun appimage-build/AppRun/v2.0.0/AppRun-Release-${{ matrix.job.arch }}
 
-      - name: Normalize AppImage name
-        shell: bash
-        run: |
-          shopt -s nullglob
-          expected="findesk-${{ env.VERSION }}-${{ matrix.job.arch }}.AppImage"
-          for f in appimage/*.AppImage; do
-            [ "$(basename "$f")" = "$expected" ] || mv "$f" "appimage/$expected"
-          done
-
       - name: Publish appimage package
         if: env.UPLOAD_ARTIFACT == 'true'
         uses: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844 # v1
