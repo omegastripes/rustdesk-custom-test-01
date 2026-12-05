@@ -136,9 +136,9 @@ fi
 log "Processing res/icon.ico from icon.png"
 
 for size in 16 32 48 64 128 256 512 1024; do
-    "$CONVERT" icon.png -resize ${size}x${size} ${size}.png
+    "$CONVERT" icon.png -resize ${size}x${size} PNG32:${size}.png
 done
-"$CONVERT" 16.png 32.png 48.png 128.png 256.png -colors 256 icon.ico
+"$CONVERT" 16.png 32.png 48.png 64.png 128.png 256.png icon.ico
 log "  -> icon.ico"
 
 # --- Linux hicolor ---
