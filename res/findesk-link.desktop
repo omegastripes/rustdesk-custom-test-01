@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=FinDesk
+NoDisplay=true
+MimeType=x-scheme-handler/findesk;
+TryExec=findesk
+Exec=findesk %u
+Icon=findesk
+Terminal=false
+Type=Application
+StartupNotify=false
+StartupWMClass=findesk
