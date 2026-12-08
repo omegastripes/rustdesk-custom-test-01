@@ -43,7 +43,7 @@ pub fn start(args: &mut [String]) {
     {
         let app_name = get_app_name().to_lowercase();
         let app_dir = std::env::var("APPDIR").unwrap_or("".to_string());
-        let mut so_path = format!("/usr/share/{app_name}/libsciter-gtk.so".to_owned());
+        let mut so_path = format!("/usr/share/{app_name}/libsciter-gtk.so");
         for (prefix, dir) in [
             ("", "/usr"),
             ("", "/app"),
